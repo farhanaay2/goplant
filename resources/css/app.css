@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.active {
+    font-weight: bold;
+    color: green;
+}
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: #276749;
+}
+
+/* Logout */
+.logout {
+    margin-top: auto; /* dorong ke bawah */
+}
+
+.logout button {
+    width: 100%;
+    padding: 12px 20px;
+    background: #c53030; /* merah menonjol */
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.logout button:hover {
+    background: #9b2c2c;
+}
+
+.input {
+    @apply bg-white text-gray-900 border border-gray-300;
+}
+
+.dark .input {
+    @apply bg-gray-800 text-gray-100 border-gray-600;
+}
+
+
+/* Transisi tema global */
+html {
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+* {
+  transition: background-color 200ms ease,
+              color 200ms ease,
+              border-color 200ms ease;
+}
